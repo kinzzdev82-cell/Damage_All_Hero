@@ -1,1 +1,1 @@
-# Damage_All_Hero
+# DAMAGE 1HIT ALL HERO
